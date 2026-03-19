@@ -1,0 +1,5 @@
+username,password,role
+,,user
+Daminbek,1234.0,user
+Admin,,user
+admin,123,admin
